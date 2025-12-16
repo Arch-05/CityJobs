@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local City Job Finder - Find Local Jobs Near You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i data-lucide="briefcase"></i>
+                <span>LocalJobs</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="jobs.html">Find Jobs</a>
+                <a href="post-job.html">Post a Job</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Local Jobs in Your City</h1>
+            <p>Connect with local businesses and find opportunities near you. From shop assistants to delivery helpers, discover jobs that match your skills.</p>
+            <div class="hero-buttons">
+                <a href="jobs.html" class="btn btn-primary">
+                    <i data-lucide="search"></i>
+                    Find Jobs
+                </a>
+                <a href="post-job.html" class="btn btn-secondary">
+                    <i data-lucide="plus-circle"></i>
+                    Post a Job
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-illustration">
+                <i data-lucide="users"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="search"></i>
+                    </div>
+                    <h3>Search Jobs</h3>
+                    <p>Browse through local job listings in your city. Filter by category and location to find the perfect match.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="file-text"></i>
+                    </div>
+                    <h3>Apply Easily</h3>
+                    <p>Contact employers directly through the provided details. No complicated application process.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3>Post Jobs Free</h3>
+                    <p>Shop owners and HRs can post job openings for free. Reach local job seekers instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Popular Job Categories</h2>
+            <div class="categories-grid">
+                <a href="jobs.html?category=Shop" class="category-card">
+                    <i data-lucide="store"></i>
+                    <span>Shopkeeper</span>
+                </a>
+                <a href="jobs.html?category=Salon" class="category-card">
+                    <i data-lucide="scissors"></i>
+                    <span>Salon Worker</span>
+                </a>
+                <a href="jobs.html?category=Delivery" class="category-card">
+                    <i data-lucide="truck"></i>
+                    <span>Delivery Helper</span>
+                </a>
+                <a href="jobs.html?category=Office" class="category-card">
+                    <i data-lucide="laptop"></i>
+                    <span>Office Assistant</span>
+                </a>
+                <a href="jobs.html?category=Hotel" class="category-card">
+                    <i data-lucide="utensils"></i>
+                    <span>Hotel Staff</span>
+                </a>
+                <a href="jobs.html?category=Other" class="category-card">
+                    <i data-lucide="more-horizontal"></i>
+                    <span>Other Jobs</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalJobs">0</span>
+                    <span class="stat-label">Jobs Posted</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Cities Covered</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Job Categories</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Find Your Next Opportunity?</h2>
+            <p>Whether you're looking for work or looking to hire, we've got you covered.</p>
+            <div class="cta-buttons">
+                <a href="jobs.html" class="btn btn-light">Browse Jobs</a>
+                <a href="post-job.html" class="btn btn-outline-light">Post a Job</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i data-lucide="briefcase"></i>
+                        <span>LocalJobs</span>
+                    </a>
+                    <p>Connecting local talent with local businesses.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="jobs.html">Find Jobs</a>
+                    <a href="post-job.html">Post a Job</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <a href="jobs.html?category=Shop">Shop Jobs</a>
+                    <a href="jobs.html?category=Salon">Salon Jobs</a>
+                    <a href="jobs.html?category=Hotel">Hotel Jobs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                           </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        updateJobCount();
+    </script>
+</body>
+</html>

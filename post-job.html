@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Job - Local City Job Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i data-lucide="briefcase"></i>
+                <span>LocalJobs</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Find Jobs</a>
+                <a href="post-job.html" class="active">Post a Job</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Post a Job</h1>
+            <p>Fill in the details to post your job opening</p>
+        </div>
+    </section>
+
+    <!-- Job Posting Form -->
+    <section class="form-section">
+        <div class="container">
+            <div class="form-container">
+                <form id="postJobForm">
+                    <div class="form-group">
+                        <label for="jobTitle">
+                            <i data-lucide="briefcase"></i>
+                            Job Title *
+                        </label>
+                        <input type="text" id="jobTitle" placeholder="e.g., Shop Assistant, Delivery Boy, Receptionist" required>
+                        <span class="error-message" id="jobTitleError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jobCategory">
+                            <i data-lucide="folder"></i>
+                            Job Category *
+                        </label>
+                        <select id="jobCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="Shop">Shop / Retail</option>
+                            <option value="Salon">Salon / Beauty</option>
+                            <option value="Delivery">Delivery</option>
+                            <option value="Office">Office / Admin</option>
+                            <option value="Hotel">Hotel / Restaurant</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <span class="error-message" id="jobCategoryError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jobDescription">
+                            <i data-lucide="file-text"></i>
+                            Job Description *
+                        </label>
+                        <textarea id="jobDescription" rows="4" placeholder="Describe the job responsibilities, requirements, and any other details..." required></textarea>
+                        <span class="error-message" id="jobDescriptionError"></span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">
+                                <i data-lucide="map-pin"></i>
+                                City / Location *
+                            </label>
+                            <input type="text" id="city" placeholder="e.g., Mumbai, Delhi, Pune" required>
+                            <span class="error-message" id="cityError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="salary">
+                                <i data-lucide="indian-rupee"></i>
+                                Salary / Wage *
+                            </label>
+                            <input type="text" id="salary" placeholder="e.g., ₹10,000/month, ₹500/day" required>
+                            <span class="error-message" id="salaryError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactNumber">
+                                <i data-lucide="phone"></i>
+                                Contact Number *
+                            </label>
+                            <input type="tel" id="contactNumber" placeholder="e.g., 9876543210" required>
+                            <span class="error-message" id="contactNumberError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="companyName">
+                                <i data-lucide="building-2"></i>
+                                Company / Shop Name
+                            </label>
+                            <input type="text" id="companyName" placeholder="e.g., ABC Store, XYZ Salon">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        <i data-lucide="send"></i>
+                        Post Job
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon success">
+                <i data-lucide="check-circle"></i>
+            </div>
+            <h2>Job Posted Successfully!</h2>
+            <p>Your job listing is now live and visible to job seekers.</p>
+            <div class="modal-buttons">
+                <a href="jobs.html" class="btn btn-primary">View All Jobs</a>
+                <button class="btn btn-secondary" id="postAnother">Post Another Job</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i data-lucide="briefcase"></i>
+                        <span>LocalJobs</span>
+                    </a>
+                    <p>Connecting local talent with local businesses.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="jobs.html">Find Jobs</a>
+                    <a href="post-job.html">Post a Job</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <a href="jobs.html?category=Shop">Shop Jobs</a>
+                    <a href="jobs.html?category=Salon">Salon Jobs</a>
+                    <a href="jobs.html?category=Hotel">Hotel Jobs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LocalJobs. Made for local communities.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        initPostJobPage();
+    </script>
+</body>
+</html>

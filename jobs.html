@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - Local City Job Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i data-lucide="briefcase"></i>
+                <span>LocalJobs</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="jobs.html" class="active">Find Jobs</a>
+                <a href="post-job.html">Post a Job</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Find Jobs</h1>
+            <p>Browse through available job opportunities in your city</p>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <div class="search-row">
+                    <div class="search-field">
+                        <i data-lucide="search"></i>
+                        <input type="text" id="searchInput" placeholder="Search job titles...">
+                    </div>
+                    <div class="search-field">
+                        <i data-lucide="folder"></i>
+                        <select id="categoryFilter">
+                            <option value="">All Categories</option>
+                            <option value="Shop">Shop / Retail</option>
+                            <option value="Salon">Salon / Beauty</option>
+                            <option value="Delivery">Delivery</option>
+                            <option value="Office">Office / Admin</option>
+                            <option value="Hotel">Hotel / Restaurant</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <i data-lucide="map-pin"></i>
+                        <input type="text" id="cityFilter" placeholder="Enter city...">
+                    </div>
+                    <button class="btn btn-primary" id="searchBtn">
+                        <i data-lucide="search"></i>
+                        Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Listings -->
+    <section class="jobs-section">
+        <div class="container">
+            <div class="jobs-header">
+                <h2><span id="jobCount">0</span> Jobs Found</h2>
+                <button class="btn btn-secondary" id="clearFilters">
+                    <i data-lucide="x"></i>
+                    Clear Filters
+                </button>
+            </div>
+            
+            <div class="jobs-list" id="jobsList">
+                <!-- Jobs will be populated here by JavaScript -->
+            </div>
+
+            <div class="no-jobs" id="noJobs" style="display: none;">
+                <i data-lucide="inbox"></i>
+                <h3>No Jobs Found</h3>
+                <p>Try adjusting your search filters or check back later for new opportunities.</p>
+                <a href="post-job.html" class="btn btn-primary">Post a Job</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i data-lucide="briefcase"></i>
+                        <span>LocalJobs</span>
+                    </a>
+                    <p>Connecting local talent with local businesses.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="jobs.html">Find Jobs</a>
+                    <a href="post-job.html">Post a Job</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <a href="jobs.html?category=Shop">Shop Jobs</a>
+                    <a href="jobs.html?category=Salon">Salon Jobs</a>
+                    <a href="jobs.html?category=Hotel">Hotel Jobs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LocalJobs. Made for local communities.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        initJobsPage();
+    </script>
+</body>
+</html>
